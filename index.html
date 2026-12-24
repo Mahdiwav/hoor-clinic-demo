@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>کلینیک تخصصی پوست، مو و زیبایی هور | دکتر مریم ملکی (نسخه دمو)</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-soft: #f3efe8;
+      --primary: #0f5c57;
+      --primary-dark: #0a423e;
+      --primary-soft: #e6f2f0;
+      --accent: #b88a44;
+      --accent-soft: #f8f1e4;
+      --text: #1c2424;
+      --text-muted: #5a6767;
+      --border: #e5dfd5;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-sm: 0 4px 16px rgba(15, 92, 87, 0.06);
+      --shadow-md: 0 14px 36px rgba(15, 92, 87, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Demo Notice Bar */
+    .demo-bar {
+      background: #132a29;
+      color: #e9f3f2;
+      font-size: 0.85rem;
+      padding: 9px 16px;
+      text-align: center;
+    }
+    .demo-bar span {
+      color: #e6c485;
+      font-weight: 600;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), #197a73);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.15rem;
+      box-shadow: 0 6px 16px rgba(15, 92, 87, 0.22);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .brand-text small {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(15, 92, 87, 0.2);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--primary);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      border-radius: 10px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #7c5820;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+      line-height: 1.38;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p.lead {
+      font-size: 1.03rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 580px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .trust-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .trust-item span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Quick Booking Card in Hero */
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-card-head h2 {
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+
+    .pill-demo {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .quick-list {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .quick-btn {
+      width: 100%;
+      text-align: right;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: inherit;
+      transition: all 0.18s ease;
+    }
+
+    .quick-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .quick-btn strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .quick-btn small {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .quick-arrow {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .hero-card-foot {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.45rem, 2.4vw, 2rem);
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      max-width: 560px;
+      font-size: 0.95rem;
+    }
+
+    /* Services Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-card h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .service-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .service-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    /* Interactive Booking Wizard */
+    .booking-section {
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .booking-wrap {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .wizard {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .steps-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .step-pill {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .step-pill.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .step-pill.done {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .field select,
+    .field input {
+      font-family: inherit;
+      font-size: 0.92rem;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      outline: none;
+    }
+
+    .field select:focus,
+    .field input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 92, 87, 0.12);
+    }
+
+    .slot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .slot-btn {
+      padding: 9px 6px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      line-height: 1.3;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .slot-btn .slot-status {
+      font-size: 0.68rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .slot-btn.selected {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .slot-btn.selected .slot-status {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .slot-btn.booked,
+    .slot-btn:disabled {
+      background: #f2f1ed;
+      border: 1px dashed #d4d1c8;
+      color: #9ca3af;
+      cursor: not-allowed;
+      opacity: 0.85;
+    }
+
+    .slot-btn.booked .slot-time {
+      text-decoration: line-through;
+    }
+
+    .slot-btn.booked .slot-status {
+      color: #b45309;
+      background: #fef3c7;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 0.64rem;
+    }
+
+    .reminder-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid #ead8b7;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+    }
+
+    .reminder-box input {
+      margin-top: 4px;
+      accent-color: var(--primary);
+    }
+
+    .wizard-actions {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .summary-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .summary-panel h3 {
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+    }
+
+    .summary-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      font-size: 0.9rem;
+    }
+
+    .summary-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .summary-list span {
+      color: var(--text-muted);
+    }
+
+    .summary-list strong {
+      color: var(--text);
+      text-align: left;
+    }
+
+    .confirm-box {
+      display: none;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-top: 12px;
+    }
+
+    .confirm-box.show {
+      display: block;
+    }
+
+    .confirm-box h3 {
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    /* Doctor & Equipment */
+    .doctor-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .doctor-card h2 {
+      font-size: 1.55rem;
+      margin-bottom: 12px;
+    }
+
+    .doctor-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .credentials {
+      display: grid;
+      gap: 10px;
+    }
+
+    .cred-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.88rem;
+    }
+
+    .equip-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .equip-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .equip-card h3 {
+      font-size: 0.98rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .equip-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* FAQ & Testimonial */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+
+    summary {
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::after {
+      content: "+";
+      color: var(--primary);
+      font-size: 1.2rem;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 10px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .quote-card {
+      background: linear-gradient(155deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .quote-card p {
+      font-size: 0.98rem;
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+
+    .quote-card small {
+      color: #cde4e1;
+      font-size: 0.84rem;
+    }
+
+    /* Footer / Contact */
+    footer {
+      background: #132a29;
+      color: #dfecea;
+      padding: 48px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 28px;
+      margin-bottom: 28px;
+    }
+
+    footer h3 {
+      color: #fff;
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+    }
+
+    footer p,
+    footer li {
+      font-size: 0.9rem;
+      color: #c1d6d4;
+      list-style: none;
+      margin-bottom: 8px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 18px;
+      font-size: 0.82rem;
+      color: #9bb8b5;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    @media (max-width: 920px) {
+      .nav-links {
+        display: none;
+      }
+      .hero-grid,
+      .booking-wrap,
+      .doctor-card,
+      .faq-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .services-grid,
+      .equip-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .trust-row,
+      .services-grid,
+      .equip-grid,
+      .form-grid,
+      .slot-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-actions .btn-outline {
+        display: none;
+      }
+    }
+
+    /* ===== Mobile fixes ===== */
+    .brand { min-width: 0; }
+    .brand-text { min-width: 0; }
+    .nav-actions .btn-primary { white-space: nowrap; flex-shrink: 0; }
+    .btn, .tab-btn { white-space: nowrap; }
+    section[id], .hero { scroll-margin-top: 84px; }
+    .badge, .hero h1, .section-head h2, .section-head p, .quick-btn small, .quick-btn strong,
+    .service-card p, .equip-card h3, .equip-card p, .cred-item, summary, .quote-card small,
+    .demo-bar, .hero-card-foot, .trust-item span, footer p {
+      text-wrap: pretty;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      .demo-bar { font-size: 0.78rem; padding: 8px 14px; line-height: 1.7; }
+
+      /* Header */
+      .nav-wrap { height: auto; min-height: 64px; padding-top: 10px; padding-bottom: 10px; gap: 10px; }
+      .brand { flex: 1; min-width: 0; gap: 8px; }
+      .brand-mark { width: 40px; height: 40px; flex-shrink: 0; font-size: 1rem; border-radius: 11px; }
+      .brand-text strong { font-size: 0.94rem; white-space: nowrap; }
+      .brand-text small { font-size: 0.72rem; white-space: nowrap; line-height: 1.6; }
+      .nav-actions { flex-shrink: 0; }
+      .nav-actions .btn-primary { padding: 9px 13px; font-size: 0.82rem; min-height: 42px; white-space: nowrap; flex-shrink: 0; }
+      section[id], .hero { scroll-margin-top: 72px; }
+
+      /* Hero */
+      .hero { padding: 32px 0 44px; }
+      .hero-grid { gap: 26px; }
+      .badge { font-size: 0.72rem; padding: 6px 8px; gap: 6px; max-width: 100%; text-align: center; justify-content: center; line-height: 1.7; }
+      .hero h1 { font-size: 1.6rem; text-wrap: balance; }
+      .hero p.lead { font-size: 0.95rem; margin-bottom: 22px; }
+      .hero-cta { flex-direction: column; gap: 10px; margin-bottom: 24px; }
+      .hero-cta .btn { width: 100%; min-height: 48px; }
+      .trust-item { text-align: center; }
+      .hero-card { padding: 18px 16px; }
+      .quick-btn { gap: 10px; padding: 12px; }
+      .quick-btn > div { min-width: 0; }
+      .quick-arrow { flex-shrink: 0; }
+
+      section { padding: 44px 0; }
+      .section-head { margin-bottom: 22px; }
+
+      /* Tabs */
+      .tabs { gap: 8px; margin-bottom: 18px; }
+      .tab-btn { flex: 1 1 calc(50% - 4px); padding: 10px 8px; font-size: 0.84rem; min-height: 44px; text-align: center; }
+      .service-card { padding: 18px 16px; }
+      .service-card .book-this { width: 100%; min-height: 44px; }
+
+      /* Wizard */
+      .wizard { padding: 18px 14px; }
+      .steps-bar { gap: 6px; margin-bottom: 18px; }
+      .step-pill { padding: 9px 2px; font-size: 0.7rem; white-space: nowrap; display: flex; align-items: center; justify-content: center; min-height: 40px; }
+      .field select, .field input { font-size: 16px; min-height: 46px; width: 100%; max-width: 100%; }
+      .slot-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .slot-btn { min-height: 44px; padding: 8px 4px; }
+      .wizard-actions { flex-direction: column-reverse; gap: 10px; }
+      .wizard-actions > span:empty { display: none; }
+      .wizard-actions .btn { width: 100%; min-height: 48px; }
+      .summary-panel { padding: 18px 16px; }
+      .summary-list li { flex-wrap: wrap; gap: 4px 12px; }
+      .confirm-box { padding: 16px 14px; }
+
+      /* Doctor, equipment, FAQ, footer */
+      .doctor-card { padding: 22px 16px; gap: 18px; }
+      .doctor-card h2 { font-size: 1.35rem; }
+      .quote-card { padding: 22px 18px; }
+      summary { gap: 12px; min-height: 32px; }
+      summary::after { flex-shrink: 0; }
+      footer { padding: 36px 0 24px; }
+    }
+
+    @media (max-width: 374px) {
+      .brand-text small { font-size: 0.69rem; }
+    }
+
+    @media (max-width: 359px) {
+      .brand-mark { width: 36px; height: 36px; }
+      .brand-text strong { font-size: 0.88rem; }
+      .brand-text small { font-size: 0.6rem; }
+      .nav-actions .btn-primary { padding: 8px 10px; font-size: 0.78rem; }
+      .step-pill { font-size: 0.64rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">
+    <span>نسخه دمو (پیشنهاد بازطراحی صفحه اصلی و مسیر نوبت‌دهی)</span> · طراحی‌شده اختصاصی برای کلینیک تخصصی پوست، مو و زیبایی هور (اصفهان)
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <div class="brand-mark">هور</div>
+        <div class="brand-text">
+          <strong>کلینیک تخصصی هور</strong>
+          <small>دکتر مریم ملکی · متخصص پوست و مو</small>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#services">خدمات کلینیک</a></li>
+        <li><a href="#booking">رزرو نوبت آنلاین</a></li>
+        <li><a href="#doctor">درباره دکتر ملکی</a></li>
+        <li><a href="#equipment">تجهیزات</a></li>
+        <li><a href="#contact">تماس با ما</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:03136662224" class="btn btn-outline btn-sm">تماس: 031-36662224</a>
+        <a href="#booking" class="btn btn-primary btn-sm">دریافت نوبت</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">اصفهان، خیابان چهارباغ بالا · کلینیک تخصصی پوست، مو و لیزر</div>
+          <h1>زیبایی و درمان تخصصی پوست و مو با <span>مسیر نوبت‌دهی ساده و شفاف</span></h1>
+          <p class="lead">
+            در کلینیک تخصصی هور با مدیریت دکتر مریم ملکی، خدمات جوان‌سازی، لیزر موهای زائد، کاشت ابرو و درمان‌های تخصصی پوست و مو با تجهیزات استاندارد اروپایی و آمریکایی ارائه می‌شود.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#booking" class="btn btn-primary">شروع رزرو نوبت آنلاین</a>
+            <a href="#services" class="btn btn-outline">مشاهده دسته‌بندی خدمات</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <strong>تخصص و تجربه</strong>
+              <span>عضو انجمن متخصصین پوست آمریکا و اروپا</span>
+            </div>
+            <div class="trust-item">
+              <strong>تجهیزات روز دنیا</strong>
+              <span>کوترا آمریکا، پرایم لیزر، هایفو گلد، اسکارلت</span>
+            </div>
+            <div class="trust-item">
+              <strong>مشاوره واتساپ</strong>
+              <span>پاسخ‌گویی مستقیم: 09308558300</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="انتخاب سریع خدمت برای رزرو">
+          <div class="hero-card-head">
+            <h2>انتخاب سریع خدمت</h2>
+            <span class="pill-demo">دموی تعاملی</span>
+          </div>
+          <div class="quick-list">
+            <button type="button" class="quick-btn" data-cat="laser" data-service="لیزر موهای زائد (کوترا / پرایم لیزر)">
+              <div>
+                <strong>لیزر موهای زائد</strong>
+                <small>کوترا آمریکا، پرایم لیزر اسپانیا، الکساندریت آپوجی</small>
+              </div>
+              <span class="quick-arrow">←</span>
+            </button>
+            <button type="button" class="quick-btn" data-cat="beauty" data-service="هایفوتراپی دابلو گلد">
+              <div>
+                <strong>هایفوتراپی و جوان‌سازی</strong>
+                <small>هایفو گلد، فیلر، بوتاکس، مزوژل، آر اف اسکارلت</small>
+              </div>
+              <span class="quick-arrow">←</span>
+            </button>
+            <button type="button" class="quick-btn" data-cat="medical" data-service="ویزیت و درمان تخصصی پوست و مو">
+              <div>
+                <strong>درمان بیماری‌های پوست و مو</strong>
+                <small>درمان اسکار، ریزش مو، PRP، بیماری‌های مقاوم پوستی</small>
+              </div>
+              <span class="quick-arrow">←</span>
+            </button>
+            <button type="button" class="quick-btn" data-cat="eyebrow" data-service="کاشت ابرو بدون جراحی (iTPro)">
+              <div>
+                <strong>کاشت ابرو</strong>
+                <small>بدون جراحی با دستگاه iTPro یا به روش جراحی</small>
+              </div>
+              <span class="quick-arrow">←</span>
+            </button>
+          </div>
+          <div class="hero-card-foot">
+            با کلیک روی هر خدمت، فرم رزرو پایین صفحه مستقیماً روی همان خدمت تنظیم می‌شود و برای خدمات دوره‌ای مانند لیزر، یادآوری خودکار فعال است.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>خدمات تخصصی کلینیک هور</h2>
+            <p>دسته‌بندی شفاف خدمات برای دسترسی سریع‌تر مراجعان؛ هر خدمت را می‌توان انتخاب کرد و مستقیم وارد مسیر نوبت‌دهی شد.</p>
+          </div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="دسته‌بندی خدمات">
+          <button type="button" class="tab-btn active" data-tab="beauty">زیبایی و جوان‌سازی</button>
+          <button type="button" class="tab-btn" data-tab="laser">لیزر موهای زائد</button>
+          <button type="button" class="tab-btn" data-tab="medical">درمانی پوست و مو</button>
+          <button type="button" class="tab-btn" data-tab="eyebrow">کاشت ابرو</button>
+          <button type="button" class="tab-btn" data-tab="surgery">خدمات جراحی</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Booking -->
+    <section id="booking" class="booking-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>مسیر پیشنهادی رزرو نوبت آنلاین</h2>
+            <p>در سه مرحله کوتاه، مراجعه‌کننده خدمت، بازه زمانی و یادآوری جلسات دوره‌ای را مشخص می‌کند تا کار پذیرش کلینیک سبک‌تر و منظم‌تر شود.</p>
+          </div>
+        </div>
+
+        <div class="booking-wrap">
+          <div class="wizard">
+            <div class="steps-bar">
+              <div class="step-pill active" id="pill1">۱. انتخاب خدمت</div>
+              <div class="step-pill" id="pill2">۲. زمان مراجعه</div>
+              <div class="step-pill" id="pill3">۳. اطلاعات و ثبت</div>
+            </div>
+
+            <form id="bookingForm" novalidate>
+              <!-- Step 1 -->
+              <div class="step-pane" id="step1">
+                <div class="form-grid">
+                  <div class="field full">
+                    <label for="catSelect">دسته خدمت</label>
+                    <select id="catSelect">
+                      <option value="beauty">زیبایی و جوان‌سازی</option>
+                      <option value="laser">لیزر موهای زائد</option>
+                      <option value="medical">درمانی پوست و مو</option>
+                      <option value="eyebrow">کاشت ابرو</option>
+                      <option value="surgery">خدمات جراحی</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="serviceSelect">خدمت مورد نظر</label>
+                    <select id="serviceSelect"></select>
+                  </div>
+                  <div class="field full">
+                    <label for="visitType">نوع مراجعه</label>
+                    <select id="visitType">
+                      <option value="مشاوره و ارزیابی اولیه">مشاوره و ارزیابی اولیه</option>
+                      <option value="انجام خدمت / جلسه درمانی">انجام خدمت / جلسه درمانی</option>
+                      <option value="جلسه پیگیری یا ترمیم">جلسه پیگیری یا ترمیم</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="wizard-actions">
+                  <span></span>
+                  <button type="button" class="btn btn-primary" id="toStep2">مرحله بعد: انتخاب زمان</button>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="step-pane" id="step2" style="display:none;">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="daySelect">روز پیشنهادی (نمونه)</label>
+                    <select id="daySelect">
+                      <option value="شنبه">شنبه</option>
+                      <option value="یکشنبه">یکشنبه</option>
+                      <option value="دوشنبه">دوشنبه</option>
+                      <option value="سه‌شنبه">سه‌شنبه</option>
+                      <option value="چهارشنبه">چهارشنبه</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="shiftSelect">نوبت مراجعه</label>
+                    <select id="shiftSelect">
+                      <option value="صبح">نوبت صبح</option>
+                      <option value="عصر">نوبت عصر</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label>انتخاب بازه ساعتی (ساعات نمونه در دمو)</label>
+                    <div class="slot-grid" id="slotGrid">
+                      <button type="button" class="slot-btn selected" data-slot="10:00">۱۰:۰۰</button>
+                      <button type="button" class="slot-btn" data-slot="11:30">۱۱:۳۰</button>
+                      <button type="button" class="slot-btn" data-slot="16:30">۱۶:۳۰</button>
+                      <button type="button" class="slot-btn" data-slot="17:30">۱۷:۳۰</button>
+                      <button type="button" class="slot-btn" data-slot="18:30">۱۸:۳۰</button>
+                      <button type="button" class="slot-btn" data-slot="19:30">۱۹:۳۰</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="wizard-actions">
+                  <button type="button" class="btn btn-outline" id="backTo1">مرحله قبل</button>
+                  <button type="button" class="btn btn-primary" id="toStep3">مرحله بعد: ثبت اطلاعات</button>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="step-pane" id="step3" style="display:none;">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="patientName">نام و نام خانوادگی</label>
+                    <input type="text" id="patientName" placeholder="مثلاً: سارا محمدی" />
+                  </div>
+                  <div class="field">
+                    <label for="patientPhone">شماره موبایل</label>
+                    <input type="tel" id="patientPhone" placeholder="09xxxxxxxxx" dir="ltr" style="text-align:right;" />
+                  </div>
+                </div>
+
+                <label class="reminder-box">
+                  <input type="checkbox" id="reminderCheck" checked />
+                  <div>
+                    <strong>یادآوری خودکار نوبت و جلسات دوره‌ای</strong>
+                    <div style="color: var(--text-muted); margin-top: 2px;">
+                      ارسال یادآور ۲۴ ساعت قبل از نوبت و یادآوری خودکار جلسه بعدی (به‌ویژه برای جلسات دوره‌ای لیزر موهای زائد).
+                    </div>
+                  </div>
+                </label>
+
+                <div class="wizard-actions">
+                  <button type="button" class="btn btn-outline" id="backTo2">مرحله قبل</button>
+                  <button type="submit" class="btn btn-primary">ثبت درخواست نوبت (دمو)</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="confirm-box" id="confirmBox">
+              <h3>درخواست نوبت شما در حالت دمو ثبت شد</h3>
+              <p id="confirmText" style="font-size: 0.9rem; margin-bottom: 12px;"></p>
+              <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 14px;">
+                نکته دمو: در نسخه نهایی روی سایت وردپرسی یا نسخه بازطراحی‌شده، این درخواست مستقیماً در پنل پذیرش ثبت می‌شود و پیامک/واتساپ تأیید برای مراجعه‌کننده ارسال می‌گردد.
+              </p>
+              <button type="button" class="btn btn-outline btn-sm" id="resetDemo">ثبت یک تست جدید</button>
+            </div>
+          </div>
+
+          <aside class="summary-panel">
+            <h3>خلاصه انتخاب شما</h3>
+            <ul class="summary-list">
+              <li><span>دسته خدمت</span><strong id="sumCat">زیبایی و جوان‌سازی</strong></li>
+              <li><span>خدمت</span><strong id="sumService">هایفوتراپی دابلو گلد</strong></li>
+              <li><span>نوع مراجعه</span><strong id="sumVisit">مشاوره و ارزیابی اولیه</strong></li>
+              <li><span>زمان انتخابی</span><strong id="sumTime">شنبه · ساعت ۱۰:۰۰</strong></li>
+              <li><span>یادآوری خودکار</span><strong id="sumReminder">فعال</strong></li>
+            </ul>
+            <div style="margin-top: 18px; padding: 14px; background: var(--bg); border-radius: var(--radius-sm); font-size: 0.84rem; color: var(--text-muted);">
+              مشاوره مستقیم تلفنی یا واتساپ نیز بدون اختلال در کنار رزرو آنلاین در دسترس مراجعان باقی می‌ماند:
+              <strong style="display:block; color: var(--primary); margin-top: 4px;">031-36662224 · 09308558300</strong>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctor -->
+    <section id="doctor">
+      <div class="container">
+        <div class="doctor-card">
+          <div>
+            <div class="badge" style="margin-bottom: 12px;">بنیان‌گذار کلینیک هور</div>
+            <h2>دکتر مریم ملکی</h2>
+            <p>
+              دکتر مریم ملکی تحصیلات دکترای عمومی را در سال ۱۳۶۹ با کسب رتبه اول کشور و دکترای تخصصی پوست و مو را در سال ۱۳۷۷ با کسب رتبه اول استان و رتبه سوم کشور به پایان رسانده‌اند.
+            </p>
+            <p>
+              ایشان با حضور مستمر در سمینارها و کنگره‌های بین‌المللی پوست و مو و تجهیز کلینیک به دستگاه‌های استاندارد اروپا و آمریکا، خدمات تخصصی درمانی و زیبایی را در شهر اصفهان ارائه می‌دهند.
+            </p>
+          </div>
+          <div class="credentials">
+            <div class="cred-item">رتبه اول کشور در دکترای عمومی (۱۳۶۹)</div>
+            <div class="cred-item">رتبه اول استان و سوم کشور در تخصص پوست و مو (۱۳۷۷)</div>
+            <div class="cred-item">عضو انجمن متخصصین پوست آمریکا (۱۳۸۱) و اروپا (۱۳۸۳)</div>
+            <div class="cred-item">ثبت اختراع دستگاه سنجش عمر گرافت‌های مو در پیوند موی طبیعی (۱۳۸۹)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipment -->
+    <section id="equipment" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>تجهیزات کلینیک هور</h2>
+            <p>معرفی یکدست و خوانای بخشی از تجهیزات تخصصی کلینیک هور.</p>
+          </div>
+        </div>
+        <div class="equip-grid">
+          <div class="equip-card">
+            <h3>الکس سرد Excel HR و ان‌دی‌یگ کوترا (Cutera)</h3>
+            <p>ساخت آمریکا؛ جهت رفع موهای زائد و درمان ضایعات عروقی.</p>
+          </div>
+          <div class="equip-card">
+            <h3>لیزر الکساندریت آپوجی (Apogee Cynosure)</h3>
+            <p>ساخت آمریکا؛ رفع موهای زائد با ایمنی بالا و عارضه حداقلی.</p>
+          </div>
+          <div class="equip-card">
+            <h3>هایفو گلد پریمیوم</h3>
+            <p>برای لیفت و جوان‌سازی غیرتهاجمی پوست بدون دوره نقاهت.</p>
+          </div>
+          <div class="equip-card">
+            <h3>آر اف فرکشنال اسکارلت (Scarlet)</h3>
+            <p>بهره‌گیری از امواج رادیوفرکانس فرکشنال برای جوان‌سازی و بهبود بافت پوست.</p>
+          </div>
+          <div class="equip-card">
+            <h3>آر اف فرکشنال Lutronic Infini</h3>
+            <p>جهت سفت کردن پوست صورت بدون عوارض.</p>
+          </div>
+          <div class="equip-card">
+            <h3>دستگاه لیپوماتیک</h3>
+            <p>روش نوین تخلیه چربی و لاغری موضعی.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & Testimonial -->
+    <section style="padding-top: 16px;">
+      <div class="container faq-grid">
+        <div>
+          <h2 style="font-size: 1.45rem; margin-bottom: 18px;">سوالات پرتکرار مراجعان</h2>
+          <details open>
+            <summary>هایفوتراپی چه مدت زمان می‌برد و دوره نقاهت دارد؟</summary>
+            <p>جلسه هایفوتراپی حدود ۴۵ دقیقه زمان می‌برد، سرپایی است و بدون دوره نقاهت، زخم یا کبودی انجام می‌شود. این روش برای سنین ۳۰ سال به بالا مناسب است.</p>
+          </details>
+          <details>
+            <summary>آیا هایفوتراپی جایگزین بوتاکس یا فیلر است؟</summary>
+            <p>خیر؛ برای چروک‌های داینامیک مانند خط اخم و پیشانی تزریق بوتاکس، و برای خط خنده عمیق تزریق فیلر مورد نیاز است. در جلسه مشاوره بهترین ترکیب درمانی مشخص می‌شود.</p>
+          </details>
+          <details>
+            <summary>ماده اصلی فیلرهای تزریقی چیست؟</summary>
+            <p>مطمئن‌ترین ماده اصلی فیلرها هیالورونیک اسید است که به‌طور طبیعی در پوست وجود دارد و برای بازگرداندن حجم و اصلاح خطوط صورت استفاده می‌شود.</p>
+          </details>
+        </div>
+
+        <div class="quote-card">
+          <div style="font-size: 0.82rem; color: #e6c485; font-weight: 600; margin-bottom: 10px;">دیدگاه مراجعان کلینیک</div>
+          <p>«واقعاً خوشحالم که پیش خانم دکتر ملکی رفتم. من همیشه از نتیجه‌گیری‌های زیبایی می‌ترسیدم، اما ایشون خیلی با دقت و با حوصله همه سوالات منو جواب دادن.»</p>
+          <small>برگرفته از دیدگاه‌های ثبت‌شده در وب‌سایت کلینیک هور</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>کلینیک تخصصی پوست، مو و زیبایی هور</h3>
+          <p>اصفهان، خیابان چهارباغ بالا، جنب مجتمع پارک، ساختمان گلستان، طبقه فوقانی بانک سپه</p>
+        </div>
+        <div>
+          <h3>راه‌های ارتباطی</h3>
+          <ul>
+            <li>تلفن کلینیک: <a href="tel:03136662224">031-36662224</a> و <a href="tel:03136662065">031-36662065</a></li>
+            <li>مشاوره واتساپ: <a href="tel:09308558300">09308558300</a></li>
+            <li>اینستاگرام: <a href="https://instagram.com/hoorlaser_center" target="_blank" rel="noopener noreferrer">@hoorlaser_center</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>دسترسی سریع</h3>
+          <ul>
+            <li><a href="#services">خدمات کلینیک</a></li>
+            <li><a href="#booking">رزرو نوبت آنلاین</a></li>
+            <li><a href="#doctor">درباره دکتر مریم ملکی</a></li>
+            <li><a href="#equipment">تجهیزات</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>نسخه دموی پیشنهادی برای بهینه‌سازی تجربه کاربری و مسیر نوبت‌دهی کلینیک هور</span>
+        <span>پیشنهاد فنی و پیاده‌سازی: مهدی فقانی</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const SERVICES = {
+      beauty: {
+        label: "زیبایی و جوان‌سازی",
+        items: [
+          { name: "هایفوتراپی دابلو گلد", desc: "لیفت و جوان‌سازی غیرتهاجمی در یک جلسه ۴۵ دقیقه‌ای بدون دوره نقاهت." },
+          { name: "تزریق فیلر و بوتاکس", desc: "اصلاح خطوط و فرم‌دهی با فیلر هیالورونیک اسید و بوتاکس تخصصی." },
+          { name: "مزوژل، پروفایلو و الانسه", desc: "آبرسانی عمقی، کلاژن‌سازی و بهبود کیفیت پوست." },
+          { name: "آر اف سوزنی اسکارلت (Scarlet)", desc: "جوان‌سازی، بهبود منافذ و سفت‌سازی بافت پوست." },
+          { name: "لیفت با نخ و لیزر جنسیس", desc: "بهبود افتادگی پوست و یکدست‌سازی بافت و شفافیت پوست." },
+          { name: "درمان لک، کک‌ومک و تیرگی", desc: "برنامه درمانی متناسب با نوع پوست با دستگاه‌های تخصصی." }
+        ]
+      },
+      laser: {
+        label: "لیزر موهای زائد",
+        items: [
+          { name: "لیزر موهای زائد (کوترا / پرایم لیزر)", desc: "انجام لیزر با دستگاه کوترا آمریکا (Cutera) و پرایم لیزر اسپانیا با امکان یادآوری دوره‌ای جلسات." },
+          { name: "لیزر الکساندریت آپوجی (Apogee Cynosure)", desc: "قدرت بالا در حذف فولیکول مو همراه با ایمنی بالا." },
+          { name: "پاک کردن انواع تاتو", desc: "حذف تاتو صورت، چشم و بدن با تنظیمات تخصصی." }
+        ]
+      },
+      medical: {
+        label: "درمانی پوست و مو",
+        items: [
+          { name: "ویزیت و درمان تخصصی پوست و مو", desc: "تشخیص و درمان پسوریازیس، ویتیلیگو، اگزما، لیکن پلان و آکنه مقاوم." },
+          { name: "درمان اسکار، جای جوش و سوختگی", desc: "بهبود اسکار آکنه و اسکارهای جراحی بدون ایجاد زخم جدید." },
+          { name: "درمان ریزش مو، PRP و هیر فیلر", desc: "بررسی علت ریزش مو و تقویت فولیکول‌ها با روش‌های تخصصی." },
+          { name: "درمان تعریق شدید و میگرن مزمن با بوتاکس", desc: "کاربردهای درمانی تخصصی بوتاکس تحت نظر متخصص پوست." }
+        ]
+      },
+      eyebrow: {
+        label: "کاشت ابرو",
+        items: [
+          { name: "کاشت ابرو بدون جراحی (iTPro)", desc: "برداشت موی بلند با دستگاه iTPro و طراحی طبیعی خواب ابرو." },
+          { name: "کاشت ابرو به روش جراحی", desc: "طراحی و کاشت تخصصی متناسب با فرم چهره و نیاز مراجعه‌کننده." }
+        ]
+      },
+      surgery: {
+        label: "خدمات جراحی",
+        items: [
+          { name: "آندولیفت (Endolift)", desc: "لیفت و کاهش چربی موضعی صورت و غبغب با کمترین تهاجم." },
+          { name: "بلفاروپلاستی و تزریق چربی", desc: "جراحی پلک و جوان‌سازی چهره با چربی طبیعی." },
+          { name: "ساکشن غبغب و جراحی ضایعات پوستی", desc: "خارج کردن چربی غبغب، جراحی خال، کیست و لیپوم." }
+        ]
+      }
+    };
+
+    const grid = document.getElementById("servicesGrid");
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const catSelect = document.getElementById("catSelect");
+    const serviceSelect = document.getElementById("serviceSelect");
+    const visitType = document.getElementById("visitType");
+    const daySelect = document.getElementById("daySelect");
+    const shiftSelect = document.getElementById("shiftSelect");
+    const reminderCheck = document.getElementById("reminderCheck");
+    const slotGrid = document.getElementById("slotGrid");
+
+    const SHIFT_SLOTS = {
+      "صبح": [
+        { value: "09:30", label: "۰۹:۳۰" },
+        { value: "10:00", label: "۱۰:۰۰" },
+        { value: "10:30", label: "۱۰:۳۰" },
+        { value: "11:00", label: "۱۱:۰۰" },
+        { value: "11:30", label: "۱۱:۳۰" },
+        { value: "12:00", label: "۱۲:۰۰" }
+      ],
+      "عصر": [
+        { value: "16:00", label: "۱۶:۰۰" },
+        { value: "16:30", label: "۱۶:۳۰" },
+        { value: "17:00", label: "۱۷:۰۰" },
+        { value: "17:30", label: "۱۷:۳۰" },
+        { value: "18:30", label: "۱۸:۳۰" },
+        { value: "19:30", label: "۱۹:۳۰" }
+      ]
+    };
+
+    const BOOKED_SLOTS = {
+      "شنبه":     { "صبح": ["09:30", "11:00"], "عصر": ["16:30", "18:30"] },
+      "یکشنبه":   { "صبح": ["10:00", "11:30"], "عصر": ["17:00", "19:30"] },
+      "دوشنبه":   { "صبح": ["09:30", "10:30"], "عصر": ["16:00", "17:30"] },
+      "سه‌شنبه":  { "صبح": ["10:30", "12:00"], "عصر": ["16:30", "17:30"] },
+      "چهارشنبه": { "صبح": ["10:00", "11:00"], "عصر": ["17:00", "18:30"] }
+    };
+
+    let selectedSlot = "10:00";
+    let selectedSlotLabel = "۱۰:۰۰";
+
+    function renderSlots() {
+      const day = daySelect.value;
+      const shift = shiftSelect.value;
+      const slots = SHIFT_SLOTS[shift] || SHIFT_SLOTS["صبح"];
+      const booked = (BOOKED_SLOTS[day] && BOOKED_SLOTS[day][shift]) || [];
+
+      const available = slots.filter(s => !booked.includes(s.value));
+      const keepCurrent = available.find(s => s.value === selectedSlot);
+      const active = keepCurrent || available[0] || slots[0];
+      selectedSlot = active.value;
+      selectedSlotLabel = active.label;
+
+      slotGrid.innerHTML = slots.map(s => {
+        const isBooked = booked.includes(s.value);
+        const isSelected = !isBooked && s.value === selectedSlot;
+        const cls = isBooked ? "slot-btn booked" : (isSelected ? "slot-btn selected" : "slot-btn");
+        const statusText = isBooked ? "تکمیل شده" : "آزاد";
+        return `<button type="button" class="${cls}" data-slot="${s.value}" data-label="${s.label}" ${isBooked ? 'disabled aria-disabled="true"' : ''}><span class="slot-time">${s.label}</span><span class="slot-status">${statusText}</span></button>`;
+      }).join("");
+
+      slotGrid.querySelectorAll(".slot-btn:not(:disabled)").forEach(btn => {
+        btn.addEventListener("click", () => {
+          slotGrid.querySelectorAll(".slot-btn").forEach(b => b.classList.remove("selected"));
+          btn.classList.add("selected");
+          selectedSlot = btn.dataset.slot;
+          selectedSlotLabel = btn.dataset.label;
+          updateSummary();
+        });
+      });
+
+      updateSummary();
+    }
+
+    function renderServices(catKey) {
+      const cat = SERVICES[catKey];
+      grid.innerHTML = cat.items.map(item => `
+        <article class="service-card">
+          <div>
+            <span class="service-tag">${cat.label}</span>
+            <h3>${item.name}</h3>
+            <p>${item.desc}</p>
+          </div>
+          <div>
+            <button type="button" class="btn btn-outline btn-sm book-this" data-cat="${catKey}" data-service="${item.name}">
+              رزرو نوبت برای این خدمت
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      grid.querySelectorAll(".book-this").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectForBooking(btn.dataset.cat, btn.dataset.service);
+        });
+      });
+    }
+
+    function populateServiceSelect(catKey, preferredService) {
+      const items = SERVICES[catKey].items;
+      serviceSelect.innerHTML = items.map(i => `<option value="${i.name}">${i.name}</option>`).join("");
+      if (preferredService && items.some(i => i.name === preferredService)) {
+        serviceSelect.value = preferredService;
+      }
+      updateSummary();
+    }
+
+    function selectForBooking(catKey, serviceName) {
+      catSelect.value = catKey;
+      populateServiceSelect(catKey, serviceName);
+      goToStep(1);
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function updateSummary() {
+      document.getElementById("sumCat").textContent = SERVICES[catSelect.value].label;
+      document.getElementById("sumService").textContent = serviceSelect.value;
+      document.getElementById("sumVisit").textContent = visitType.value;
+      document.getElementById("sumTime").textContent = `${daySelect.value} (${shiftSelect.value}) · ساعت ${selectedSlotLabel}`;
+      document.getElementById("sumReminder").textContent = reminderCheck.checked ? "فعال (پیامک / واتساپ)" : "غیرفعال";
+    }
+
+    function goToStep(stepNum) {
+      [1, 2, 3].forEach(n => {
+        document.getElementById(`step${n}`).style.display = n === stepNum ? "block" : "none";
+        const pill = document.getElementById(`pill${n}`);
+        pill.classList.remove("active", "done");
+        if (n < stepNum) pill.classList.add("done");
+        if (n === stepNum) pill.classList.add("active");
+      });
+      document.getElementById("confirmBox").classList.remove("show");
+      document.getElementById("bookingForm").style.display = "block";
+      updateSummary();
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderServices(btn.dataset.tab);
+      });
+    });
+
+    document.querySelectorAll(".quick-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectForBooking(btn.dataset.cat, btn.dataset.service);
+      });
+    });
+
+    catSelect.addEventListener("change", () => populateServiceSelect(catSelect.value));
+    serviceSelect.addEventListener("change", updateSummary);
+    visitType.addEventListener("change", updateSummary);
+    daySelect.addEventListener("change", renderSlots);
+    shiftSelect.addEventListener("change", renderSlots);
+    reminderCheck.addEventListener("change", updateSummary);
+
+    document.getElementById("toStep2").addEventListener("click", () => goToStep(2));
+    document.getElementById("backTo1").addEventListener("click", () => goToStep(1));
+    document.getElementById("toStep3").addEventListener("click", () => goToStep(3));
+    document.getElementById("backTo2").addEventListener("click", () => goToStep(2));
+
+    document.getElementById("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("patientName").value.trim() || "مراجعه‌کننده گرامی";
+      const phone = document.getElementById("patientPhone").value.trim() || "شماره واردنشده (حالت دمو)";
+      const reminderText = reminderCheck.checked ? "با یادآوری خودکار نوبت و جلسات دوره‌ای" : "بدون یادآوری خودکار";
+
+      document.getElementById("confirmText").textContent =
+        `${name} عزیز، درخواست نوبت برای «${serviceSelect.value}» (${visitType.value}) در روز ${daySelect.value} (${shiftSelect.value}) ساعت ${selectedSlotLabel} (${reminderText}) برای شماره ${phone} ثبت شد.`;
+      document.getElementById("bookingForm").style.display = "none";
+      document.getElementById("confirmBox").classList.add("show");
+      [1, 2, 3].forEach(n => {
+        const pill = document.getElementById(`pill${n}`);
+        pill.classList.remove("active");
+        pill.classList.add("done");
+      });
+    });
+
+    document.getElementById("resetDemo").addEventListener("click", () => goToStep(1));
+
+    // Init
+    renderServices("beauty");
+    populateServiceSelect("beauty");
+    renderSlots();
+  </script>
+</body>
+</html>
